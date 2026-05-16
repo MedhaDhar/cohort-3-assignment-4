@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
+
+    <title>Dashboard UI</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main>
+      <div class="progress-card">
+        <div class="top">
+          <h2>
+            Brand of <br />
+            Designing
+          </h2>
+
+          <span>•••</span>
+        </div>
+
+        <div class="progress-circle">
+          <div class="inner-circle">
+            <h1>75%</h1>
+            <p>Progress</p>
+          </div>
+        </div>
+
+        <div class="bottom">
+          <h1>2.5K</h1>
+
+          <p>
+            263 contributions in <br />
+            the last year
+          </p>
+
+          <button>
+            View report
+            <span>›</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="views-card">
+        <div class="top">
+          <h1 class="number">4.875</h1>
+          <div class="heart-icon">❤️</div>
+        </div>
+
+        <p class="label">Project Views<br />last year</p>
+
+        <div class="bottom">
+          <div class="badge">
+            <span class="arrow">↗</span>
+            +15%
+          </div>
+          <span class="vs-text">vs last year</span>
+        </div>
+      </div>
+
+      <div class="users-card">
+        <p class="label">New Users</p>
+        <h1 class="number">57K</h1>
+        <div class="bottom">
+          <div>
+            <p class="trend">+10% ↗</p>
+            <p class="vs-text">vs last month</p>
+          </div>
+          <div class="icon-circle">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-card">
+        <p class="heading">
+          Team of passionate<br />designers and<br />developers
+        </p>
+
+        <div class="avatars">
+          <div
+            class="avatar"
+            style="
+              background-image: url(&quot;assets/avatar1.png&quot;);
+              z-index: 4;
+            "
+          ></div>
+          <div
+            class="avatar"
+            style="
+              background-image: url(&quot;assets/avatar2.png&quot;);
+              z-index: 3;
+            "
+          ></div>
+          <div
+            class="avatar"
+            style="
+              background-image: url(&quot;assets/avatar3.png&quot;);
+              z-index: 2;
+            "
+          ></div>
+          <div
+            class="avatar"
+            style="
+              background-image: url(&quot;assets/avatar4.png&quot;);
+              z-index: 1;
+            "
+          ></div>
+          <div class="avatar-more">+2</div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div>
+          <p class="clients-label">Daily<br />New clients</p>
+          <h1 class="number">54</h1>
+        </div>
+
+        <div class="bottom">
+          <div>
+            <p class="trend">+40% ↗</p>
+            <p class="vs-text">vs yesterday</p>
+          </div>
+          <div class="icon-circle">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="8.5" cy="7" r="4" />
+              <line x1="20" y1="8" x2="20" y2="14" />
+              <line x1="23" y1="11" x2="17" y2="11" />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-circle"></div>
+
+        <img class="heroimg" src="assets/girlheroimage.png" alt="Hero" />
+
+        <!-- Project Growth -->
+        <div class="hero-widget widget-growth">
+          <div class="widget-title">Project Growth <span>···</span></div>
+          <svg
+            viewBox="0 0 130 50"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <polyline
+              points="0,45 25,38 50,30 75,20 95,22 110,10 130,5"
+              fill="none"
+              stroke="#f03060"
+              stroke-width="2"
+              stroke-linejoin="round"
+            />
+            <circle cx="110" cy="10" r="4" fill="#f03060" />
+          </svg>
+        </div>
+
+        <!-- Total Plays -->
+        <div class="hero-widget widget-plays">
+          <div class="play-btn">
+            <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21" /></svg>
+          </div>
+          <div>
+            <div class="play-num">26.807</div>
+            <div class="play-sub">Total Plays</div>
+          </div>
+        </div>
+
+        <!-- Conversion Age -->
+        <div class="hero-widget widget-conversion">
+          <div class="widget-title">Conversion Age <span>···</span></div>
+          <div class="bars">
+            <div class="bar-group">
+              <div class="bar-pair">
+                <div
+                  class="bar-seg"
+                  style="height: 45px; background: #f9a8b4"
+                ></div>
+                <div
+                  class="bar-seg"
+                  style="height: 55px; background: #f03060"
+                ></div>
+              </div>
+              <span>18–24</span>
+            </div>
+            <div class="bar-group">
+              <div class="bar-pair">
+                <div
+                  class="bar-seg"
+                  style="height: 35px; background: #fbbf24"
+                ></div>
+                <div
+                  class="bar-seg"
+                  style="height: 50px; background: #f59e0b"
+                ></div>
+              </div>
+              <span>25–34</span>
+            </div>
+            <div class="bar-group">
+              <div class="bar-pair">
+                <div
+                  class="bar-seg"
+                  style="height: 50px; background: #f9a8b4"
+                ></div>
+                <div
+                  class="bar-seg"
+                  style="height: 40px; background: #f03060"
+                ></div>
+              </div>
+              <span>35–44</span>
+            </div>
+            <div class="bar-group">
+              <div class="bar-pair">
+                <div
+                  class="bar-seg"
+                  style="height: 30px; background: #fbbf24"
+                ></div>
+                <div
+                  class="bar-seg"
+                  style="height: 45px; background: #f59e0b"
+                ></div>
+              </div>
+              <span>45+</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Engagement Rate -->
+        <div class="hero-widget widget-engage">
+          <span class="engage-dots">···</span>
+          <div class="engage-icon">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+              />
+            </svg>
+          </div>
+          <div class="engage-num">19,46%</div>
+          <div class="engage-label">Engagement Rate</div>
+          <div class="engage-trend">↗ +102,48%</div>
+        </div>
+      </div>
+
+      <div class="agency-card">
+        <div class="top">
+          <h2 class="heading">
+            Smart Digital<br />
+            Agency For Your<br />
+            <span class="highlight">Business</span>
+          </h2>
+          <button class="arrow-btn">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <line x1="7" y1="17" x2="17" y2="7" />
+              <polyline points="7 7 17 7 17 17" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="photos">
+          <div
+            class="photo"
+            style="background-image: url(&quot;assets/img2.png&quot;)"
+          ></div>
+          <div
+            class="photo"
+            style="background-image: url(&quot;assets/img1.png&quot;)"
+          ></div>
+        </div>
+
+        <div class="bottom">
+          <div class="mini-avatars">
+            <div
+              class="mini-avatar"
+              style="background-image: url(&quot;assets/ava1.png&quot;)"
+            ></div>
+            <div
+              class="mini-avatar"
+              style="background-image: url(&quot;assets/ava2.png&quot;)"
+            ></div>
+            <div
+              class="mini-avatar"
+              style="background-image: url(&quot;assets/ava3.png&quot;)"
+            ></div>
+          </div>
+          <div class="add-btn">+</div>
+        </div>
+      </div>
+
+      <div class="cubo-card">
+        <div class="cubo-card__inner">
+
+    <!-- Three circles logo -->
+    <svg class="cubo-card__logo" viewBox="0 0 80 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="30" cy="28" r="20" stroke="#111" stroke-width="1.8"/>
+      <circle cx="50" cy="28" r="20" stroke="#111" stroke-width="1.8"/>
+      <circle cx="40" cy="44" r="20" stroke="#111" stroke-width="1.8"/>
+    </svg>
+
+    <h2 class="cubo-card__title">CUBO</h2>
+    <p class="cubo-card__subtitle">Digital Studio</p>
+
+    <button class="cubo-card__btn">
+      Discover more
+      <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3 8h10M9 4l4 4-4 4" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+
+  </div>
+      </div>
+
+      <div class="font-card">
+        <div class="top">
+          <div class="text">
+            <p class="title">Font</p>
+            <p class="subtitle">Sk- Modernist</p>
+          </div>
+          <div class="badge">Aa</div>
+        </div>
+
+        <div class="swatches">
+          <div class="swatch swatch-1"></div>
+          <div class="swatch swatch-2"></div>
+          <div class="swatch swatch-3"></div>
+          <div class="swatch swatch-4"></div>
+        </div>
+
+        <div class="footer">
+          <p>View all fonts</p>
+          <span> <i class="ri-arrow-right-s-line"></i> </span>
+        </div>
+      </div>
+
+      <div class="future-card">
+        <img class="future-card__image" src="assets/black_3d_model_transparent.png" alt="3D blob" />
+  <div class="future-card__content">
+    <h2 class="future-card__title">We Build Future of Design Industry</h2>
+    <p class="future-card__subtitle">Crafting Meaningful UX/UI Design</p>
+    <button class="future-card__btn">
+      Explore more
+      <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3 8h10M9 4l4 4-4 4" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+    </div>
+      </div>
+    </main>
+  </body>
+</html>
